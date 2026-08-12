@@ -42,6 +42,8 @@ The objectives of this project are to:
 ├── README.md
 └── .gitignore
 
+```
+
 The project also generates local database, log and test-result files during execution. Generated files such as Python bytecode and logs are excluded from version control.
 
 1. Vulnerable Implementation
