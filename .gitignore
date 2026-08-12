@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+
+#Testing folders
+testing.db
+sqlInjection.py
+payloads.txt
+
+# Logs
+*.log
+
+# Local/generated test results
+payload_test_results.json
